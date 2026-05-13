@@ -1,5 +1,5 @@
 // --- KONFIGURASI ---
-var SPREADSHEET_ID = '1WduLstFmfvPWhRbClIaInqEKyp1ORjsed-OkR3sU92Q';
+var SPREADSHEET_ID = '1le7Y8J4ydVEZDm1W9jrukWPymcEBWHBpAuv-Vd2gD5o';
 
 // Configuration for Sheet Headers (Schema)
 // PENTING: Urutan di sini menentukan urutan kolom di Spreadsheet
